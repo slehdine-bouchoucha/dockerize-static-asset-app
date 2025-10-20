@@ -1,0 +1,1 @@
+# dockerize-static-asset-app
